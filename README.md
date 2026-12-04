@@ -8,9 +8,18 @@ Open `index.html` in Chrome, Edge, Firefox or Safari. Then:
 
 1. **File → Open image…** (or drag a photo onto the canvas).
 2. Edit.
-3. **File → Export…**, then right-click the preview and choose **Save image**.
+3. **File → Save project** (Ctrl+S) to keep your layers, or **File → Export image…** and **Download** for a finished JPEG or PNG.
 
-Edits aren't saved automatically, so export before closing the page.
+## Saving projects
+
+**Save project** (Ctrl+S) keeps everything: every layer and its name, opacity, blend mode and mask, your selection, plus where you're at (zoom, position, tool, brush settings and colours). After the first save, changes save automatically, and the top-right corner shows **Saved**.
+
+- When you come back, Silverpoint reopens the project you were last working on, exactly where you left off.
+- Unsaved work is also autosaved, so a closed tab isn't lost.
+- **File → Your projects…** lists everything you've saved, with thumbnails, so you can open or delete them.
+- Projects live in the browser on that device. **File → Download project file…** saves a `.silverpoint.json` file to back up or move to another computer. **Open project file…** (or dropping the file on the canvas) brings it back.
+
+Undo history starts fresh each time a project is opened.
 
 ## A quick routine for family photos
 
@@ -51,6 +60,7 @@ The Layer menu also has one-step **Scale layer…**, **Rotate layer…**, rotate
 | Key | Tool | | Key | Action |
 |---|---|---|---|---|
 | V | Move | | Ctrl+Z / Ctrl+Shift+Z | Undo / redo |
+| | | | Ctrl+S / Ctrl+Shift+S | Save project / save as new |
 | Q | Free transform (resize/rotate layer) | | Arrow keys | Nudge layer (Move tool) |
 | M | Select (rectangle/ellipse) | | Ctrl+A / Ctrl+D | Select all / deselect |
 | L | Lasso | | Ctrl+M | Curves |
