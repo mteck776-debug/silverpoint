@@ -10,6 +10,21 @@ Open `index.html` in Chrome, Edge, Firefox or Safari. Then:
 2. Edit.
 3. **File → Save project** (Ctrl+S) to keep your layers, or **File → Export image…** and **Download** for a finished JPEG or PNG.
 
+## Changing one layer's colour and style
+
+Double-click a layer's thumbnail, click the palette button under the Layers list, or choose **Layer → Layer style & colour…**. Changes affect only that layer and stay editable, so you can come back and tweak them later:
+
+- **Colour:** brightness, contrast, saturation, hue shift, warmth and tint.
+- **Replace colour:** click **Pick from photo**, click the colour to change (a red shirt, say), choose the new colour, and widen **Range** until the whole area changes.
+- **Colourise:** tint the whole layer one colour, for example sepia or a duotone look.
+- **Colour overlay**, **Outline**, **Drop shadow** and **Outer glow**, handy for text and cut-outs.
+
+Layers with a style show **fx** in the Layers list. **Merge style into pixels** makes it permanent, and **Clear layer style** removes it. The Image menu adjustments (Curves, Levels and so on) also work on just the active layer, but they change its pixels directly.
+
+## Picking colours
+
+With the Brush, Paint bucket, Gradient, Shape or Type tool, **hold Alt and click** (or drag) to pick a colour from the picture without switching tools. A ring shows the new colour on top and the old one underneath. The Eyedropper tool can sample **All layers** or just the **Current layer**.
+
 ## Saving projects
 
 **Save project** (Ctrl+S) keeps everything: every layer and its name, opacity, blend mode and mask, your selection, plus where you're at (zoom, position, tool, brush settings and colours). After the first save, changes save automatically, and the top-right corner shows **Saved**.
