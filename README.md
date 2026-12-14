@@ -105,8 +105,8 @@ The Layer menu also has one-step **Scale layer…**, **Rotate layer…**, rotate
 | S | Clone stamp | | 1–0 | Brush opacity |
 | E | Eraser | | X / D | Swap / reset colours |
 | O | Dodge / burn | | Space + drag | Pan |
-| G | Fill / gradient |
-| P | Path | | Ctrl+scroll | Zoom |
+| G | Fill / gradient | | Ctrl+scroll | Zoom |
+| P | Path | | Enter / Backspace | Finish path / remove last point |
 | T | Type | | Ctrl+0 | Fit on screen |
 
 ## Hosting it as a website (optional)
