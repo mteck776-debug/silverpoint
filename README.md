@@ -21,9 +21,28 @@ Double-click a layer's thumbnail, click the palette button under the Layers list
 
 Layers with a style show **fx** in the Layers list. **Merge style into pixels** makes it permanent, and **Clear layer style** removes it. The Image menu adjustments (Curves, Levels and so on) also work on just the active layer, but they change its pixels directly.
 
+## Path tool (P)
+
+Draw a path, then turn it into a line, an arrow or a trail of shapes.
+
+1. **Click points** to place each point (drag to fine-tune, drag any point later to move it), or switch to **Freehand** and just draw.
+2. Pick a **Style**: Line, Dashed, Dotted, Arrow (heads at the end, start or both) or **Pattern**.
+3. For patterns, choose the **Shape** (dots, stars, hearts, arrows, chevrons, triangles, diamonds, squares, flowers, leaves) and set:
+   - **Amount** and **Size**.
+   - **Size mix**, **Turn mix** and **Scatter**, for a hand-placed, varied look.
+   - **Colours**: foreground, alternate, fade from foreground to background, or a random mix.
+   - **Follow path**, which turns each shape along the line. **Shuffle** gives a new random arrangement.
+4. **Enter** or double-click finishes. **Backspace** removes the last point, and **Esc** cancels.
+
+Everything previews live, so you can change the settings before finishing. Each path goes on its own new layer by default, so you can move, resize or style it afterwards. Turn on **Smooth curve** for flowing lines or **Closed loop** to join the ends. Clicking the first point also closes the loop.
+
+## Typing exact values
+
+Every slider's number can be clicked and typed into. For example, click the brush size, type `1` and press Enter. The up and down arrow keys nudge the value (hold Shift for steps of 10), and Esc cancels the edit. The layer opacity box works the same way.
+
 ## Picking colours
 
-With the Brush, Paint bucket, Gradient, Shape or Type tool, **hold Alt and click** (or drag) to pick a colour from the picture without switching tools. A ring shows the new colour on top and the old one underneath. The Eyedropper tool can sample **All layers** or just the **Current layer**.
+With the Brush, Paint bucket, Gradient, Shape, Type or Path tool, **hold Alt and click** (or drag) to pick a colour from the picture without switching tools. A ring shows the new colour on top and the old one underneath. The Eyedropper tool can sample **All layers** or just the **Current layer**.
 
 ## Saving projects
 
@@ -86,7 +105,8 @@ The Layer menu also has one-step **Scale layer…**, **Rotate layer…**, rotate
 | S | Clone stamp | | 1–0 | Brush opacity |
 | E | Eraser | | X / D | Swap / reset colours |
 | O | Dodge / burn | | Space + drag | Pan |
-| G | Fill / gradient | | Ctrl+scroll | Zoom |
+| G | Fill / gradient |
+| P | Path | | Ctrl+scroll | Zoom |
 | T | Type | | Ctrl+0 | Fit on screen |
 
 ## Hosting it as a website (optional)
